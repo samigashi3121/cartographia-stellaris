@@ -1,8 +1,8 @@
 CARTOGRAPHIA STELLARIS — deployment package
 ===========================================
 
-Live atlas: https://samigashi3121.github.io/cartographia-stellaris/
-Source:     https://github.com/samigashi3121/cartographia-stellaris
+Live atlas: https://cartographia.github.io/
+Source:     https://github.com/cartographia/cartographia.github.io
 
 cartographia-stellaris.html  -> the entire site, self-contained. Open it in a
                                 browser, or upload to any static host (rename
