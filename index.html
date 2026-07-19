@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cartographia Stellaris</title>
+  <meta name="description" content="An interactive stellar cartography atlas of nearby and notable stars.">
+  <script>
+    location.replace("cartographia-stellaris.html" + location.search + location.hash);
+  </script>
+</head>
+<body>
+  <p>
+    Opening
+    <a id="atlas-link" href="cartographia-stellaris.html">Cartographia Stellaris</a>…
+  </p>
+  <script>
+    document.getElementById("atlas-link").href =
+      "cartographia-stellaris.html" + location.search + location.hash;
+  </script>
+</body>
+</html>
